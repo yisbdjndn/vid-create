@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      text-align: center;
+      margin-top: 40px;
+    }
+    .impact-text {
+      font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+      font-weight: bold;
+    }
+    .big {
+      font-size: 80px;
+    }
+    .medium {
+      font-size: 50px;
+    }
+  </style>
+</head>
+<body>
+  <div class="impact-text big">Ahmad</div>
+  <div class="impact-text medium">TEST</div>
+</body>
+</html>
